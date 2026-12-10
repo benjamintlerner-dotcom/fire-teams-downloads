@@ -1,8 +1,8 @@
 # Fire Teams: downloads
 
-Fire Teams is a squad battle you command by voice. Each player runs it on their own PC and commands four soldiers,
-Alpha, Bravo, Charlie and Delta, by talking to them. What you say is understood on your own PC, on its graphics card:
-nothing anyone says leaves their PC.
+Fire Teams is a squad battle you command by voice. Each player runs it on their own PC and commands twelve soldiers
+in three squads of four, Alpha, Bravo and Charlie, by talking to them. What you say is understood on your own PC, on
+its graphics card: nothing anyone says leaves their PC.
 
 ## Installing
 
