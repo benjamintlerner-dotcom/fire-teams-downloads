@@ -2,7 +2,8 @@
 
 Fire Teams is a squad battle you command by voice. Each player runs it on their own PC and commands twelve soldiers
 in three squads of four, Alpha, Bravo and Charlie, by talking to them. What you say is understood on your own PC, on
-its graphics card: nothing anyone says leaves their PC.
+its graphics card: nothing anyone says leaves their PC. The one exception is a private voice playtest, which a
+player has to start on purpose with a code from the developer: it uploads that player's own push-to-talk commands.
 
 ## Installing
 
